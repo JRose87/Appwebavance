@@ -1,3 +1,244 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "cover-1",
+      "imageUrl": "https://images.unsplash.com/photo-1671647694655-95abb95fe5fc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxzY2ktZmklMjB3YXJyaW9yfGVufDB8fHx8MTc2MTYyODg4Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sci-fi warrior"
+    },
+    {
+      "id": "ss-1-1",
+      "imageUrl": "https://images.unsplash.com/photo-1701014159143-09482059f571?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxhbGllbiUyMHBsYW5ldHxlbnwwfHx8fDE3NjE2MzcyNzh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "alien planet"
+    },
+    {
+      "id": "ss-1-2",
+      "imageUrl": "https://images.unsplash.com/photo-1746690783368-9bbcf7cea12a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxzcGFjZXNoaXAlMjBjb2NrcGl0fGVufDB8fHx8MTc2MTU4Njg4Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "spaceship cockpit"
+    },
+    {
+      "id": "ss-1-3",
+      "imageUrl": "https://images.unsplash.com/photo-1675326570919-946d728e9a25?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxmdXR1cmlzdGljJTIwY2l0eXxlbnwwfHx8fDE3NjE2NTc1MjN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "futuristic city"
+    },
+    {
+      "id": "cover-2",
+      "imageUrl": "https://images.unsplash.com/photo-1534447677768-be436bb09401?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxmYW50YXN5JTIwbGFuZHNjYXBlfGVufDB8fHx8MTc2MTYwNjA0Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fantasy landscape"
+    },
+    {
+      "id": "ss-2-1",
+      "imageUrl": "https://images.unsplash.com/photo-1614872375964-9ee013fffbda?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8ZHJhZ29uJTIwZmxpZ2h0fGVufDB8fHx8MTc2MTY1OTQzN3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "dragon flight"
+    },
+    {
+      "id": "ss-2-2",
+      "imageUrl": "https://images.unsplash.com/photo-1505028106030-e07ea1bd80c3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxlbmNoYW50ZWQlMjBmb3Jlc3R8ZW58MHx8fHwxNzYxNjMxNjU4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "enchanted forest"
+    },
+    {
+      "id": "ss-2-3",
+      "imageUrl": "https://images.unsplash.com/photo-1689792949281-2ebdb217a4b7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxjYXN0bGUlMjBzaWVnZXxlbnwwfHx8fDE3NjE1ODQ4Nzh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "castle siege"
+    },
+    {
+      "id": "cover-3",
+      "imageUrl": "https://images.unsplash.com/photo-1602136773736-34d445b989cb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxjeWJlcnB1bmslMjBjaXR5fGVufDB8fHx8MTc2MTYwODEzNHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cyberpunk city"
+    },
+    {
+      "id": "ss-3-1",
+      "imageUrl": "https://images.unsplash.com/photo-1600748338443-f7ea1054ed6b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxuZW9uJTIwc3RyZWV0fGVufDB8fHx8MTc2MTY1OTQzN3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "neon street"
+    },
+    {
+      "id": "ss-3-2",
+      "imageUrl": "https://images.unsplash.com/photo-1655036387197-566206c80980?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxoYWNrZXIlMjBoaWRlb3V0fGVufDB8fHx8MTc2MTY1OTQzN3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "hacker hideout"
+    },
+    {
+      "id": "ss-3-3",
+      "imageUrl": "https://images.unsplash.com/photo-1713641056306-3fd6140b100b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxmbHlpbmclMjBjYXJ8ZW58MHx8fHwxNzYxNjM4NjQyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "flying car"
+    },
+    {
+      "id": "cover-4",
+      "imageUrl": "https://images.unsplash.com/photo-1632214790681-7087f4c8d139?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxyYWNlJTIwY2FyfGVufDB8fHx8MTc2MTU3NjkxNHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "race car"
+    },
+    {
+      "id": "ss-4-1",
+      "imageUrl": "https://images.unsplash.com/photo-1572359642202-3cc832e60700?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxyYWNlJTIwdHJhY2t8ZW58MHx8fHwxNzYxNTY4MzEwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "race track"
+    },
+    {
+      "id": "ss-4-2",
+      "imageUrl": "https://images.unsplash.com/photo-1526726538690-5cbf956ae2fd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxjYXIlMjBnYXJhZ2V8ZW58MHx8fHwxNzYxNjU5NDM3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "car garage"
+    },
+    {
+      "id": "ss-4-3",
+      "imageUrl": "https://images.unsplash.com/photo-1667657105272-98d07758c489?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxkcmlmdGluZyUyMGNhcnxlbnwwfHx8fDE3NjE2NTk0Mzd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "drifting car"
+    },
+    {
+      "id": "cover-5",
+      "imageUrl": "https://images.unsplash.com/photo-1748546424325-c3f177c84418?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxzb2xkaWVyJTIwc2lsaG91ZXR0ZXxlbnwwfHx8fDE3NjE2NTk0Mzd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "soldier silhouette"
+    },
+    {
+      "id": "ss-5-1",
+      "imageUrl": "https://images.unsplash.com/photo-1759568558640-3c9239a6153e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxiYXR0bGVmaWVsZCUyMGV4cGxvc2lvbnxlbnwwfHx8fDE3NjE1ODQ4MDZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "battlefield explosion"
+    },
+    {
+      "id": "ss-5-2",
+      "imageUrl": "https://images.unsplash.com/photo-1713879888873-6075d90e46a8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxzbmlwZXIlMjBzY29wZXxlbnwwfHx8fDE3NjE2NTk0Mzd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sniper scope"
+    },
+    {
+      "id": "ss-5-3",
+      "imageUrl": "https://images.unsplash.com/photo-1728964493745-933101476b55?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxtaWxpdGFyeSUyMGhlbGljb3B0ZXJ8ZW58MHx8fHwxNzYxNjU5NDM4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "military helicopter"
+    },
+    {
+      "id": "cover-6",
+      "imageUrl": "https://images.unsplash.com/photo-1760434875920-2b7a79ea163a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxpc29tZXRyaWMlMjB3b3JsZHxlbnwwfHx8fDE3NjE2NTk0Mzl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "isometric world"
+    },
+    {
+      "id": "ss-6-1",
+      "imageUrl": "https://images.unsplash.com/photo-1613469945003-68a65841a3b5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxjaXR5JTIwYnVpbGRpbmd8ZW58MHx8fHwxNzYxNTk1NjUzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "city building"
+    },
+    {
+      "id": "ss-6-2",
+      "imageUrl": "https://images.unsplash.com/photo-1712107651727-493c2a7cee51?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxhcm15JTIwZm9ybWF0aW9ufGVufDB8fHx8MTc2MTY1OTQzN3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "army formation"
+    },
+    {
+      "id": "ss-6-3",
+      "imageUrl": "https://images.unsplash.com/photo-1760281580893-471c5e3147be?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxyZXNvdXJjZSUyMG1hbmFnZW1lbnR8ZW58MHx8fHwxNzYxNjU5NDM4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "resource management"
+    },
+    {
+      "id": "cover-7",
+      "imageUrl": "https://images.unsplash.com/photo-1721884258632-a93d386ababf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx6b21iaWUlMjBob3JkZXxlbnwwfHx8fDE3NjE2MzcyNzh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "zombie horde"
+    },
+    {
+      "id": "ss-7-1",
+      "imageUrl": "https://images.unsplash.com/photo-1720097842823-3d671c5ed27b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxwb3N0LWFwb2NhbHlwdGljJTIwY2l0eXxlbnwwfHx8fDE3NjE2NTk0Mzh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "post-apocalyptic city"
+    },
+    {
+      "id": "ss-7-2",
+      "imageUrl": "https://images.unsplash.com/photo-1742641922324-4d64cb71d56e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxzdXJ2aXZvciUyMGNhbXB8ZW58MHx8fHwxNzYxNjU5NDM3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "survivor camp"
+    },
+    {
+      "id": "ss-7-3",
+      "imageUrl": "https://images.unsplash.com/photo-1695606453006-6f439d88418c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxjcmFmdGluZyUyMG1lbnV8ZW58MHx8fHwxNzYxNjU5NDM3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "crafting menu"
+    },
+    {
+      "id": "cover-8",
+      "imageUrl": "https://images.unsplash.com/photo-1593085512500-5d55148d6f0d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjYXJ0b29uJTIwY2hhcmFjdGVyfGVufDB8fHx8MTc2MTYzNTcyNHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cartoon character"
+    },
+    {
+      "id": "ss-8-1",
+      "imageUrl": "https://images.unsplash.com/photo-1736063129345-da4ddf87bb9c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHx2aWJyYW50JTIwd29ybGR8ZW58MHx8fHwxNzYxNjU5NDM3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "vibrant world"
+    },
+    {
+      "id": "ss-8-2",
+      "imageUrl": "https://images.unsplash.com/photo-1726584596583-447361060792?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxqdW1waW5nJTIwcHV6emxlfGVufDB8fHx8MTc2MTY1OTQzOHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "jumping puzzle"
+    },
+    {
+      "id": "ss-8-3",
+      "imageUrl": "https://images.unsplash.com/photo-1617176892789-6b7d8ea3e365?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxib3NzJTIwYmF0dGxlfGVufDB8fHx8MTc2MTYzNzI3OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "boss battle"
+    },
+    {
+      "id": "cover-9",
+      "imageUrl": "https://images.unsplash.com/photo-1676411237170-ddca6e4c158a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxhYnN0cmFjdCUyMHNoYXBlc3xlbnwwfHx8fDE3NjE1OTQ0MjV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "abstract shapes"
+    },
+    {
+      "id": "ss-9-1",
+      "imageUrl": "https://images.unsplash.com/photo-1656711137407-80d812fbe8bf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxnbG93aW5nJTIwYmxvY2tzfGVufDB8fHx8MTc2MTY1OTQzOHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "glowing blocks"
+    },
+    {
+      "id": "ss-9-2",
+      "imageUrl": "https://images.unsplash.com/photo-1573038715708-096d0004ea0a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxsaW5lJTIwcHV6emxlfGVufDB8fHx8MTc2MTY1OTQzN3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "line puzzle"
+    },
+    {
+      "id": "ss-9-3",
+      "imageUrl": "https://images.unsplash.com/photo-1701350659612-c4740dac512b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxjb2xvcmZ1bCUyMHBhdHRlcm58ZW58MHx8fHwxNzYxNTgwMjUyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "colorful pattern"
+    },
+    {
+      "id": "cover-10",
+      "imageUrl": "https://images.unsplash.com/photo-1565483276060-e6730c0cc6a1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzcG9ydHMlMjBzdGFkaXVtfGVufDB8fHx8MTc2MTU4NDU0M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sports stadium"
+    },
+    {
+      "id": "ss-10-1",
+      "imageUrl": "https://images.unsplash.com/photo-1517466787929-bc90951d0974?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxmb290YmFsbCUyMHBsYXllcnN8ZW58MHx8fHwxNzYxNjU5NDM3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "football players"
+    },
+    {
+      "id": "ss-10-2",
+      "imageUrl": "https://images.unsplash.com/photo-1600534220378-df36338afc40?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxiYXNrZXRiYWxsJTIwY291cnR8ZW58MHx8fHwxNzYxNjU4Mjc4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "basketball court"
+    },
+    {
+      "id": "ss-10-3",
+      "imageUrl": "https://picsum.photos/seed/game10ss3/800/450",
+      "imageHint": "manager mode"
+    },
+    {
+      "id": "cover-11",
+      "imageUrl": "https://images.unsplash.com/photo-1682187517559-0b4b104548d0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxrbmlnaHQlMjBhcm1vcnxlbnwwfHx8fDE3NjE2MDI4NjB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "knight armor"
+    },
+    {
+      "id": "ss-11-1",
+      "imageUrl": "https://images.unsplash.com/photo-1643096798261-6e01c316b4b4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxkYXJrJTIwZHVuZ2VvbnxlbnwwfHx8fDE3NjE2NTk0Mzd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "dark dungeon"
+    },
+    {
+      "id": "ss-11-2",
+      "imageUrl": "https://images.unsplash.com/photo-1617176892789-6b7d8ea3e365?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzb3Vsc2xpa2UlMjBib3NzfGVufDB8fHx8MTc2MTY1OTQzN3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "soulslike boss"
+    },
+    {
+      "id": "ss-11-3",
+      "imageUrl": "https://images.unsplash.com/photo-1515744442492-766f900d9fa7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxib25maXJlJTIwcmVzdHxlbnwwfHx8fDE3NjE2NTk0Mzh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "bonfire rest"
+    },
+    {
+      "id": "cover-12",
+      "imageUrl": "https://images.unsplash.com/photo-1746906921901-97ba85e0ea6e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8ZmFybWluZyUyMGNhcnRvb258ZW58MHx8fHwxNzYxNjU5NDM4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "farming cartoon"
+    },
+    {
+      "id": "ss-12-1",
+      "imageUrl": "https://images.unsplash.com/photo-1714165803318-4b050fd30ba6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxjb3p5JTIwdmlsbGFnZXxlbnwwfHx8fDE3NjE2MzU4NzZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cozy village"
+    },
+    {
+      "id": "ss-12-2",
+      "imageUrl": "https://images.unsplash.com/photo-1715360378677-d6375ac03dbf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxwbGFudGluZyUyMGNyb3BzfGVufDB8fHx8MTc2MTY1OTQzN3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "planting crops"
+    },
+    {
+      "id": "ss-12-3",
+      "imageUrl": "https://images.unsplash.com/photo-1558935240-671eb30fc5bf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxhbmltYWwlMjBiYXJufGVufDB8fHx8MTc2MTY1OTQzOHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "animal barn"
+    }
+  ]
 }
